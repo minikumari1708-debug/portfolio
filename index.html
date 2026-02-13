@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kesav Morathoti — Portfolio</title>
+
+  <!-- Google font for a modern look -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Kesav Morathoti</a>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a class="btn-ghost" href="https://github.com/Morathoti-Kesav" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <button id="menuBtn" class="menu-btn" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Hello — I'm <span class="accent">Kesav Morathoti</span></h1>
+        <p class="tagline">Web Developer • C Programmer</p>
+        <p class="lead">I build clean, responsive front-end interfaces and enjoy solving problems with thoughtful code.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn">Get in touch</a>
+          <a href="https://github.com/Morathoti-Kesav" class="btn-outline" target="_blank" rel="noopener">View GitHub</a>
+        </div>
+      </div>
+
+      <!-- Simple avatar / illustration -->
+      <div class="hero-card">
+        <!-- Avatar placeholder -->
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#6EE7B7"/>
+                <stop offset="1" stop-color="#3B82F6"/>
+              </linearGradient>
+            </defs>
+            <rect rx="18" width="120" height="120" fill="url(#g)"/>
+            <g transform="translate(20,26)" fill="#fff">
+              <circle cx="40" cy="24" r="14"/>
+              <rect x="6" y="56" width="68" height="18" rx="9"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="hero-meta">
+          <div><strong>College:</strong> NITP</div>
+          <div><strong>Branch:</strong> CSE</div>
+          <div><strong>Roll No:</strong> 2506078</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="card about-card">
+          <!-- About text: brief bio -->
+          <p>Hello! I'm Kesav — a web developer and C programmer studying at NITP. I enjoy creating responsive UI, writing clean code, and learning new frontend patterns. I'm currently focusing on building accessible and performant interfaces.</p>
+          <ul class="info-list">
+            <li><strong>Email:</strong> <a href="mailto:Kesavmorathoti10@gmail.com">Kesavmorathoti10@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Morathoti-Kesav" target="_blank" rel="noopener">Morathoti-Kesav</a></li>
+          </ul>
+        </div>
+
+        <div class="card details-card">
+          <!-- Quick details as cards -->
+          <div class="detail">
+            <h3>College</h3>
+            <p>NITP</p>
+          </div>
+          <div class="detail">
+            <h3>Roll No</h3>
+            <p>2506078</p>
+          </div>
+          <div class="detail">
+            <h3>Department</h3>
+            <p>CSE</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section bg-soft">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <!-- Skills grid — simple, beginner-friendly -->
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Skill cards inserted in HTML for clarity -->
+        <div class="skill-card">Web Development</div>
+        <div class="skill-card">C Programming</div>
+        <div class="skill-card">HTML &amp; CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Responsive Design</div>
+        <div class="skill-card">Git &amp; GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+
+      <div class="contact-grid">
+        <!-- Contact card with quick details -->
+        <div class="card contact-card">
+          <h3>Reach out</h3>
+          <p>I'm open to collaborations and internships. Send a short message and I'll reply as soon as I can.</p>
+          <ul class="info-list">
+            <li><strong>Email:</strong> <a href="mailto:Kesavmorathoti10@gmail.com">Kesavmorathoti10@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/Morathoti-Kesav" target="_blank" rel="noopener">Morathoti-Kesav</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact form: simple mailto via JS (no backend) -->
+        <form id="contactForm" class="card form-card" aria-label="Contact form">
+          <label>
+            <span>Name</span>
+            <input type="text" id="name" placeholder="Your name" required>
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" id="email" placeholder="you@example.com" required>
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea id="message" rows="5" placeholder="Say hi..." required></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send</button>
+            <button type="reset" class="btn-ghost">Reset</button>
+          </div>
+
+          <p class="form-note">This form opens your email client (no server required).</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> Kesav Morathoti</div>
+      <div class="footer-links">
+        <a href="https://github.com/Morathoti-Kesav" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main script -->
+  <script src="script.js"></script>
+</body>
+</html>
